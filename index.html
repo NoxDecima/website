@@ -2,13 +2,67 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Japanese Calligraphy Highlight</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>nox · custom data &amp; AI pipelines</title>
+  <meta name="description" content="Freelance AI, backend and data engineer in the Netherlands. Custom infrastructure for AI and data work.">
+  <meta name="theme-color" content="#0b0d14">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/jetbrains-mono-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="image-container">
-    <img src="nox.png" alt="Japanese Calligraphy Symbol">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="mark" fill-rule="evenodd" d="m 664.6875,0 h 270.625 a 68.740754,68.740754 30.000004 0 1 59.53124,34.370386 L 1130.1563,268.73861 a 68.740791,68.740791 90 0 1 0,68.74078 L 994.84374,571.84761 A 68.740754,68.740754 150 0 1 935.3125,606.218 H 664.6875 A 68.740754,68.740754 30.000004 0 1 605.15626,571.84761 L 469.84374,337.47939 a 68.740791,68.740791 90 0 1 0,-68.74078 L 605.15626,34.370386 A 68.740754,68.740754 150 0 1 664.6875,0 Z m 100,173.205 70.625,0 a 68.740716,68.740716 30.000018 0 1 59.53123,34.3704 l 35.31254,61.1632 a 68.740867,68.740867 90 0 1 0,68.7408 l -35.31254,61.1632 A 68.740716,68.740716 149.99998 0 1 835.3125,433.013 h -70.625 a 68.740716,68.740716 30.000018 0 1 -59.53123,-34.3704 l -35.31254,-61.1632 a 68.740867,68.740867 90 0 1 0,-68.7408 l 35.31254,-61.1632 A 68.740716,68.740716 149.99998 0 1 764.6875,173.205 Z M 0,542.7965 v 1920.625 a 39.6875,39.6875 45 0 0 39.6875,39.6875 l 120.625,0 a 77.694699,77.694699 152.94144 0 0 62.94955,-32.1555 l 553.4759,-765.078 a 28.710894,28.710894 0 0 1 46.5241,0 l 553.47595,765.078 a 77.694699,77.694699 27.058558 0 0 62.9495,32.1555 l 120.625,0 A 39.6875,39.6875 135 0 0 1600,2463.4215 V 542.7965 a 39.6875,39.6875 45 0 0 -39.6875,-39.6875 h -120.625 a 77.694644,77.694644 152.94143 0 0 -62.9495,32.15549 L 823.26203,1300.3435 a 28.71086,28.71086 0 0 1 -46.52406,0 L 223.26203,535.26449 A 77.694644,77.694644 27.058574 0 0 160.3125,503.109 H 39.6875 A 39.6875,39.6875 135 0 0 0,542.7965 Z M 1376.738,876.48549 946.68603,1470.9535 a 54.860697,54.860697 90 0 0 0,64.311 l 430.05197,594.468 a 12.850408,12.850408 162.05858 0 0 23.262,-7.532 V 884.0175 a 12.850408,12.850408 17.941425 0 0 -23.262,-7.53201 z m -1153.47597,0 430.05194,594.46801 a 54.860697,54.860697 90 0 1 0,64.311 l -430.05194,594.468 A 12.850408,12.850408 17.941425 0 1 200,2122.2005 V 884.0175 a 12.850408,12.850408 162.05858 0 1 23.26203,-7.53201 z"/></defs></svg>
+
+  <main class="stage" id="stage">
+    <canvas id="gl" aria-hidden="true"></canvas>
+    <div class="shade"></div>
+    <div class="ui">
+      <nav class="nav" aria-label="Main">
+        <a class="brand" href="#top" aria-label="nox, home">
+          <svg viewBox="0 0 1600 2503" aria-hidden="true"><use href="#mark" fill="#c8d1f0"/></svg>
+          nox
+        </a>
+        <div class="links"><a href="https://github.com/NoxDecima">github</a><a href="mailto:info@nox-decima.dev">mail</a></div>
+        <span class="status"><i aria-hidden="true"></i><span id="clock">awake</span></span>
+      </nav>
+      <div></div>
+      <div class="bottom">
+        <section class="hero" id="top" aria-label="Introduction">
+          <div class="eyebrow">◦ FREELANCE · AI · BACKEND · DATA</div>
+          <h1>custom<br>data &amp; AI<br><span class="grad">pipelines.</span></h1>
+          <p class="body">Freelance AI, backend and data engineer. I design and build custom infrastructure for AI and data work, from pipelines and models to the services and workflows that tie them into systems your team can rely on.</p>
+          <div class="cta"><a class="btn" href="mailto:info@nox-decima.dev">get in touch</a><a class="link" href="https://github.com/NoxDecima"><b>→</b> see my work on github</a></div>
+          <div class="meta"><span>◦ freelance AI engineering</span><span>◦ based in the Netherlands</span><span>◦ remote across the EU</span></div>
+        </section>
+      </div>
+      <footer class="strip" aria-label="Business details">
+        <span>© 2026 Nox Industries</span>
+        <span>KvK 42002594</span>
+        <span>BTW NL005425820B15</span>
+        <a href="mailto:info@nox-decima.dev">info@nox-decima.dev</a>
+        <button type="button" class="end" popovertarget="legal">legal notice</button>
+      </footer>
+    </div>
+  </main>
+
+  <div class="legal" id="legal" popover role="dialog" aria-labelledby="legal-title">
+    <header>
+      <svg viewBox="0 0 1600 2503" aria-hidden="true"><use href="#mark" fill="#c8d1f0"/></svg>
+      <h2 id="legal-title">Legal notice</h2>
+      <span>ART. 3:15D BW</span>
+      <button type="button" class="x" popovertarget="legal" popovertargetaction="hide" aria-label="Close legal notice">esc ✕</button>
+    </header>
+    <dl>
+      <div><dt>TRADE NAME</dt><dd>Nox Industries</dd></div>
+      <div><dt>OWNER</dt><dd>Sven Berberich</dd></div>
+      <div><dt>ADDRESS</dt><dd>Zeeburgerkade 1284<br>1019 VK Amsterdam<br>The Netherlands</dd></div>
+      <div><dt>EMAIL</dt><dd><a href="mailto:info@nox-decima.dev">info@nox-decima.dev</a></dd></div>
+      <div><dt>KVK</dt><dd class="num">42002594</dd></div>
+      <div><dt>BTW-ID</dt><dd class="num">NL005425820B15</dd></div>
+    </dl>
+    <footer><i>●</i> No cookies, no analytics. Everything on this page is served from nox-decima.dev.</footer>
   </div>
+
+  <script src="lattice.js" defer></script>
 </body>
 </html>
